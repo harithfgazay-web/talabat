@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل مطاعم بغداد | اكتشف أفضل المذاقات</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar glass">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-text">دليل مطاعم <span>بغداد</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#categories">التصنيفات</a></li>
+                <li><a href="#featured">مطاعم مميزة</a></li>
+                <li><a href="#add-restaurant">أضف مطعمك</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary">تسجيل الدخول</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg" id="parallax-bg"></div>
+        <div class="container hero-content">
+            <h1 class="reveal">اكتشف أفضل مطاعم بغداد بسهولة</h1>
+            <p class="reveal" style="transition-delay: 0.2s;">دليل شامل للمطاعم والمقاهي مع التقييمات، الصور، القوائم، والمواقع.</p>
+            
+            <div class="search-box reveal" style="transition-delay: 0.4s;">
+                <div class="search-input-wrapper">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" placeholder="ابحث عن مطعم، نوع أكل، أو منطقة...">
+                    <button class="btn btn-primary">بحث</button>
+                </div>
+            </div>
+            
+            <div class="hero-btns reveal" style="transition-delay: 0.6s;">
+                <a href="#featured" class="btn btn-primary">استكشف المطاعم</a>
+                <a href="#add-restaurant" class="btn btn-outline" style="border-color: white; color: white;">أضف مطعمك</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>تصفح حسب التصنيف</h2>
+                <p>اختر نوع الطعام المفضل لديك واستكشف الخيارات المتاحة</p>
+            </div>
+            <div class="grid-12 categories-grid">
+                <!-- Categories will be injected here or hardcoded -->
+                <div class="category-card reveal" style="transition-delay: 0.1s;">
+                    <div class="cat-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>مطاعم عراقية</h3>
+                </div>
+                <div class="category-card reveal" style="transition-delay: 0.2s;">
+                    <div class="cat-icon"><i class="fas fa-fire"></i></div>
+                    <h3>مشويات</h3>
+                </div>
+                <div class="category-card reveal" style="transition-delay: 0.3s;">
+                    <div class="cat-icon"><i class="fas fa-hamburger"></i></div>
+                    <h3>برغر</h3>
+                </div>
+                <div class="category-card reveal" style="transition-delay: 0.4s;">
+                    <div class="cat-icon"><i class="fas fa-coffee"></i></div>
+                    <h3>كافيهات</h3>
+                </div>
+                <div class="category-card reveal" style="transition-delay: 0.5s;">
+                    <div class="cat-icon"><i class="fas fa-ice-cream"></i></div>
+                    <h3>حلويات</h3>
+                </div>
+                <div class="category-card reveal" style="transition-delay: 0.6s;">
+                    <div class="cat-icon"><i class="fas fa-users"></i></div>
+                    <h3>عوائل</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Restaurants Section -->
+    <section id="featured" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>مطاعم مميزة</h2>
+                <p>نخبة من أفضل المطاعم المختارة بعناية في بغداد</p>
+            </div>
+            
+            <!-- Filters -->
+            <div class="filters-bar reveal">
+                <button class="filter-btn active">الكل</button>
+                <button class="filter-btn">الأعلى تقييماً</button>
+                <button class="filter-btn">الأقرب إليك</button>
+                <button class="filter-btn">مناسب للعوائل</button>
+            </div>
+
+            <div class="grid-12 restaurant-grid">
+                <!-- Restaurant Cards will be here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Add Restaurant Section -->
+    <section id="add-restaurant" class="section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>أضف مطعمك الآن</h2>
+                <p>كن جزءاً من دليلنا المتنامي واجعل مطعمك يظهر لآلاف الزوار يومياً</p>
+            </div>
+            
+            <div class="add-form-wrapper glass-dark reveal">
+                <div class="form-steps">
+                    <div class="step active" data-step="1">1</div>
+                    <div class="step" data-step="2">2</div>
+                    <div class="step" data-step="3">3</div>
+                </div>
+                
+                <form id="restaurant-form">
+                    <div class="form-content active" id="step-1">
+                        <h3>المعلومات الأساسية</h3>
+                        <div class="input-group">
+                            <label>اسم المطعم</label>
+                            <input type="text" placeholder="مثلاً: مطعم بغداد الجديد">
+                        </div>
+                        <div class="input-group">
+                            <label>نوع المطبخ</label>
+                            <select>
+                                <option>عراقي</option>
+                                <option>غربي</option>
+                                <option>سريع</option>
+                                <option>حلويات</option>
+                            </select>
+                        </div>
+                        <button type="button" class="btn btn-primary next-step">التالي</button>
+                    </div>
+                    
+                    <div class="form-content" id="step-2">
+                        <h3>الموقع والتواصل</h3>
+                        <div class="input-group">
+                            <label>المنطقة في بغداد</label>
+                            <input type="text" placeholder="مثلاً: المنصور، شارع 14 رمضان">
+                        </div>
+                        <div class="input-group">
+                            <label>رقم الهاتف</label>
+                            <input type="text" placeholder="07XXXXXXXX">
+                        </div>
+                        <div class="form-btns">
+                            <button type="button" class="btn btn-outline prev-step">السابق</button>
+                            <button type="button" class="btn btn-primary next-step">التالي</button>
+                        </div>
+                    </div>
+
+                    <div class="form-content" id="step-3">
+                        <h3>الصور واللمسات الأخيرة</h3>
+                        <div class="upload-box">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <p>اسحب الصور هنا أو اضغط للرفع</p>
+                        </div>
+                        <div class="form-btns">
+                            <button type="button" class="btn btn-outline prev-step">السابق</button>
+                            <button type="submit" class="btn btn-primary">إرسال الطلب</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Overlay -->
+    <div id="details-modal" class="modal">
+        <div class="modal-content glass">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="logo">
+                        <span class="logo-text">دليل مطاعم <span>بغداد</span></span>
+                    </div>
+                    <p>دليلك الأول والوحيد لاستكشاف عالم المطاعم في قلب العاصمة بغداد. جودة، مصداقية، وتجربة فريدة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#">الرئيسية</a></li>
+                        <li><a href="#">التصنيفات</a></li>
+                        <li><a href="#">تواصل معنا</a></li>
+                        <li><a href="#">أضف مطعمك</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2026 دليل مطاعم بغداد</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
